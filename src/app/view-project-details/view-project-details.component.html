@@ -1,0 +1,92 @@
+<section class="about-hero d-flex align-items-center" data-aos="fade-up">
+  <div class="container py-5">
+    <a routerLink="/projects" class="text-white text-decoration-none mb-5">
+       ← Back to Projects
+    </a>
+    <h1 class="fw-bold text-white" data-aos="zoom-in" data-aos-delay="120" [innerHTML]="project?.viewTitle | lineBreak:3"> </h1>
+
+                <div class="mt-5">
+                <span class="badge text-white mt-3"
+              style="background-color: #5c79af;"><i class="fa fa-calendar-alt me-2"></i>{{project?.client}}</span> <br>
+              <span class="badge text-white me-2" *ngFor="let tag of project?.tags"
+              style="background-color: #5c79af"><i class="fa fa-map-marker-alt me-2"></i>{{ tag }}</span>
+              <span class="badge text-white mt-3"
+              style="background-color: #5c79af;"><i class="fa fa-calendar-alt me-2"></i>{{project?.completionDate}}</span>
+            </div>
+  </div>
+</section>
+
+<!-- project-detail.component.html -->
+<div *ngIf="project" class="container py-5">
+
+  <!-- Row with image (col-8) and project details (col-4) -->
+  <div class="row mb-5">
+    <!-- Left: Project Image -->
+    <div class="col-lg-8 mb-3">
+      <img [src]="project.imageView" alt="{{ project.title }}" class="img-fluid rounded shadow-sm">
+    </div>
+
+    <!-- Right: Project Details -->
+    <div class="col-lg-4 mb-3">
+      <div class="card p-4 shadow-sm h-100 border-0" style="background-color: #f4f4f4;">
+        <h5 class="fw-bold mb-3">Project Details</h5>
+        <p><strong>CLIENT</strong> <br> <span>{{ project.client }}</span></p>
+        <p><strong>LOCATION</strong> <br> <span>{{ project.location }}</span></p>
+        <p><strong>COMPLETION DATE</strong> <br> <span>{{ project.completionDate }}</span></p>
+        <p><strong>PROJECT TYPE</strong> <br> <span>{{ project.projectType }}</span></p>
+        <p>
+           <strong>TECHNOLOGIES USED</strong> <br> <span class="badge tag-bg me-2" *ngFor="let tech of project.technologies">{{ tech }}</span>
+        </p>
+
+        <h5 class="mt-5">RELATED PROJECTS</h5>
+        <div *ngFor="let item of project.relatedProjects" class="d-flex">
+            <img [src]="project.logoImg" alt="Pixel&Logic" class="img-fluid rounded me-3"
+            style="width: 40px; height: 40px; object-fit: cover;">
+            <p class="fw-bold">{{item}} <br> <span style="color: #504C4C;">{{project.location}}</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-width stacked sections -->
+  <div class="row mb-3">
+    <div class="col-12">
+      <h3 class="fw-bold">Project Overview</h3>
+      <p>{{ project.overview }}</p>
+    </div>
+  </div>
+
+  <div class="row mb-3">
+    <div class="col-12">
+      <h4 class="fw-bold">Objectives</h4>
+      <ol>
+        <li *ngFor="let obj of project.objectives">{{ obj }}</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="row mb-3">
+    <div class="col-12">
+      <h4 class="fw-bold">Methodology</h4>
+      <p>{{ project.methodology }}</p>
+    </div>
+  </div>
+
+  <div class="row mb-3">
+    <div class="col-12">
+      <h4 class="fw-bold">Results</h4>
+      <p>{{ project.results }}</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- cta -->
+ <section class="cta-section text-center text-white d-flex align-items-center justify-content-center" 
+         style="background: #f4f4f4; height: 300px;">
+  <div class="overlay w-100 h-100 d-flex flex-column align-items-center justify-content-center">
+    <h2 class="fw-bold text-dark">Interested in a similar project?</h2>
+    <p class="mb-4 text-dark">Let’s discuss how Pixel & Logic can help with your design needs, from web management to analysis.</p>
+    <a routerLink="/contact" class="btn px-4 py-2" style="background-color: var(--primary-color); color: white;">Contact Us Today</a>
+  </div>
+</section>

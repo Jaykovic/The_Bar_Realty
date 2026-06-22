@@ -1,0 +1,256 @@
+<section class="hero-section d-flex align-items-center">
+  <div class="hero-overlay"></div>
+
+  <div class="container position-relative">
+      <div class="text-center">
+            <h1 class="hero-title" data-aos="fade-up" data-aos-duration="900">
+              Building Value Through <br />
+              Smart Real Estate Investments
+            </h1>
+
+            <p class="hero-text" data-aos="fade-up" data-aos-delay="120">
+              At The Bar Realtors Realty Ltd, we develop, manage, and deliver real
+              estate <br> solutions that create long-term value for homeowners,
+              investors, and institutions.
+            </p>
+
+            <div class="d-flex justify-content-center">
+              <button class="btn px-4 py-2 margin" data-aos="zoom-in" data-aos-delay="240"
+              routerLink="/projects">
+                View Our Projects
+              </button>
+              <a class="btn btn-secondary-custom px-4 py-2" data-aos="zoom-in" data-aos-delay="320"
+              href="#newsletter">
+                Book Us Today
+            </a>
+            </div>
+          </div>
+  </div>
+</section>
+
+
+<!-- our services -->
+ <section class="about-section">
+    <div class="container text-center">
+    <h2 class="section-title" data-aos="fade-up">Our Core Services</h2>
+
+    <p class="about-text mx-auto" data-aos="fade-up" data-aos-delay="100">
+      The Bar Realtors Realty Ltd is a CAC-registered real estate company in
+      Nigeria, specializing in property development, investment advisory,
+      sales, leasing, and estate management. We combine industry expertise,
+      strategic planning, and compliance-driven execution to deliver real
+      estate solutions you can trust.
+    </p>
+  </div>
+
+  <!-- Core Services -->
+  <div class="container mt-5">
+    <!-- <h2 class="section-title text-center mb-5">
+      Our Core Services
+    </h2> -->
+
+    <div class="row g-4 justify-content-center">
+      <!-- Card 1 -->
+      <div class="col-lg-5 col-md-6 mb-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-card">
+          <div class="service-card-header">
+            Real Estate Development
+          </div>
+          <div class="service-card-body">
+            <p>
+              We plan, design, and execute residential, commercial, and
+              infrastructure projects with a focus on quality,
+              functionality, and sustainability.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-5 col-md-6 mb-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-card">
+          <div class="service-card-header">
+            Property Sales & Leasing
+          </div>
+          <div class="service-card-body">
+            <p>
+              From land acquisitions to finished properties, we help
+              clients buy, sell, and lease properties with transparency
+              and professional guidance.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-5 col-md-6 mb-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-card">
+          <div class="service-card-header">
+            Estate & Facility Management
+          </div>
+          <div class="service-card-body">
+            <p>
+              We manage estates and facilities efficiently—preserving
+              asset value while ensuring safety, maintenance, and tenant
+              satisfaction.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-5 col-md-6 mb-3" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-card">
+          <div class="service-card-header">
+            Property Investment & Advisory
+          </div>
+          <div class="service-card-body">
+            <p>
+              We guide investors through secure real estate opportunities,
+              feasibility analysis, and portfolio management.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="text-center mt-5">
+      <a class="btn btn-secondary-custom px-4 py-2" data-aos="zoom-in" data-aos-delay="500" href="#newsletter">
+        Book Us Today
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- projects section -->
+ <section class="projects-section">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">Projects</h2>
+
+    <!-- Projects Grid -->
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-4 col-sm-6" *ngFor="let project of projects">
+        <div class="project-card">
+          <div class="project-image">
+            <span *ngIf="project.status === 'available'" class="badge-sale">FOR SALE</span>
+            <img [src]="project.image" alt="Project image" />
+          </div>
+
+          <div class="project-info">
+            <h6>{{ project.title }}</h6>
+            <span class="project-location">{{ project.location }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- View more -->
+    <div class="text-center mt-5">
+      <button class="btn btn-secondary-custom px-4 py-2">
+        View More
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="project-details-section">
+  <div class="container">
+    <div class="row align-items-stretch">
+
+      <!-- Left column -->
+      <div class="col-lg-5 d-flex flex-column justify-content-between">
+        <div class="info-box">
+          <h6>Project Overview</h6>
+          <p>
+            This project was designed to meet modern standards of
+            functionality, comfort, and durability. It demonstrates our
+            expertise in planning, execution, and property value
+            optimization.
+          </p>
+        </div>
+
+        <div class="info-box top-spacing">
+          <h6>Key Highlights:</h6>
+          <ul>
+            <li>Strategic location</li>
+            <li>Quality construction</li>
+            <li>Efficient design</li>
+            <li>Compliance with regulatory standards</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="col-lg-2 d-none d-lg-flex justify-content-center">
+        <div class="vertical-divider"></div>
+      </div>
+
+      <!-- Right column -->
+      <div class="col-lg-5 d-flex align-items-center">
+        <div class="info-box w-100">
+          <h6>Our Development Philosophy</h6>
+          <p>We approach every project with a balance of:</p>
+          <ul>
+            <li>Market research</li>
+            <li>Smart design</li>
+            <li>Cost efficiency</li>
+            <li>Sustainable growth</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="newsletter-section mb-5" id="newsletter">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        Sign up to receive latest land & house listing
+      </div>
+
+      <div class="col-md-6">
+        <div class="d-flex">
+          <input
+            type="email"
+            class="form-control rounded-0"
+            placeholder="Enter your email"
+            [(ngModel)]="email"
+            name="newsletterEmail"
+            [class.is-invalid]="emailInvalid"
+          />
+          <button class="btn btn-dark rounded-0 px-4" (click)="subscribe()" [disabled]="isSubmitting">
+            →
+          </button>
+        </div>
+        <div *ngIf="emailInvalid" class="invalid-feedback d-block">
+          Please enter a valid email address.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Toasts for newsletter feedback -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1100">
+  <div #homeSuccessToast class="toast align-items-center text-white bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body">
+        Subscription successful
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+
+  <div #homeErrorToast class="toast align-items-center text-white bg-danger border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body">
+        Something went wrong. Please try again.
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+

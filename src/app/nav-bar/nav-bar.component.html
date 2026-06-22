@@ -1,0 +1,46 @@
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar" data-aos="fade-down" data-aos-duration="700">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand" href="#">
+      <img src="assets/images/logo.png" alt="The Bar Realtors" height="36" />
+    </a>
+
+    <!-- Mobile Toggle -->
+    <!-- <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button> -->
+    <button class="navbar-toggler border-0" type="button"  (click)="toggleMenu()">
+      <span *ngIf="!isMenuOpen" class="navbar-toggler-icon"></span>
+      <span *ngIf="isMenuOpen" class="close-icon" style="font-size:2rem;line-height:1;">&times;</span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" [class.show]="isMenuOpen" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-5">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" (click)="closeMenu()"
+          [routerLinkActiveOptions]="{ exact: true }">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about" routerLinkActive="active" (click)="closeMenu()">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/projects" routerLinkActive="active" (click)="closeMenu()">Project</a>
+        </li>
+        <!-- <li class="nav-item">
+          <a class="nav-link" routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">Contact</a>
+        </li> -->
+      </ul>
+
+      <!-- CTA -->
+      <a class="btn btn-secondary-custom ms-lg-5" href="#newsletter">
+        Book Us Today
+      </a>
+    </div>
+  </div>
+</nav>
